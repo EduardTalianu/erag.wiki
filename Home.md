@@ -163,12 +163,6 @@ Refer to the Settings tab in the GUI for all available customization options.
 - For performance issues, try adjusting the chunk size, batch size, or reducing the number of documents processed.
 - If the knowledge graph is not providing useful results, you may need to adjust the entity extraction settings or increase the minimum entity occurrence.
 
-## Future Improvements
-
-- Integration with more language models and APIs.
-- Enhanced visualization of the knowledge graph.
-- Improved entity and relationship extraction for the knowledge graph.
-- Support for additional file formats and data sources.
 
 For any issues or feature requests, please open an issue on the GitHub repository.
 
