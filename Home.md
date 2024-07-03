@@ -6,14 +6,87 @@ This RAG (Retrieval-Augmented Generation) tool is a sophisticated system that co
 ERAG (Embeddings and Retrieval-Augmented Generation) is a system designed to process documents, generate embeddings, create knowledge graphs, and perform retrieval-augmented generation tasks. This document outlines the main components and their functionalities within the ERAG system.
 The ERAG system provides a comprehensive solution for document processing, embedding generation, knowledge graph creation, and retrieval-augmented generation. By leveraging these components, users can enhance their document understanding and question-answering capabilities.
 
-## Features
+# ERAG System Features
 
-1. **Multi-modal Search**: Incorporates lexical, semantic, text, and knowledge graph searches.
-2. **Conversation Context**: Maintains context across multiple interactions for more coherent conversations.
-3. **Document Processing**: Handles various document types including DOCX, JSON, PDF, and plain text.
-4. **Embedding Generation**: Creates and manages embeddings for efficient semantic search.
-5. **Knowledge Graph**: Builds and utilizes a knowledge graph for enhanced information retrieval.
-6. **Customizable Settings**: Offers a wide range of configurable parameters through a GUI.
+The ERAG (Embeddings and Retrieval-Augmented Generation) system offers a comprehensive set of features designed to enhance document processing, information retrieval, and knowledge generation. Here are the key features of the ERAG system:
+
+1. **Multi-modal Search**
+   - Incorporates lexical, semantic, text, and knowledge graph searches
+   - Combines multiple search methods for more accurate and relevant results
+   - Allows customizable weighting of different search types
+
+2. **Conversation Context**
+   - Maintains context across multiple interactions for more coherent conversations
+   - Implements a sliding window approach to manage conversation history
+   - Utilizes conversation context to improve answer relevance
+
+3. **Document Processing**
+   - Handles various document types including DOCX, JSON, PDF, and plain text
+   - Implements configurable text chunking with overlap for optimal processing
+   - Supports batch processing of multiple documents
+
+4. **Embedding Generation**
+   - Creates and manages embeddings for efficient semantic search
+   - Utilizes state-of-the-art sentence transformer models for embedding generation
+   - Supports incremental updating of embeddings as new content is added
+
+5. **Knowledge Graph**
+   - Builds and utilizes a knowledge graph for enhanced information retrieval
+   - Extracts entities and relationships from processed documents
+   - Supports graph-based context retrieval for more comprehensive answers
+
+6. **Customizable Settings**
+   - Offers a wide range of configurable parameters through a graphical user interface
+   - Allows fine-tuning of chunk sizes, similarity thresholds, and search weights
+   - Provides options to enable/disable specific search types and features
+
+7. **Web Content Processing**
+   - Implements real-time web crawling and content extraction
+   - Supports dynamic expansion of the knowledge base with web content
+   - Offers web content summarization capabilities
+
+8. **Knol Creation**
+   - Generates comprehensive knowledge entries (knols) on specific subjects
+   - Implements a multi-stage process for knol creation, improvement, and refinement
+   - Generates and answers relevant questions to enhance knol content
+
+9. **Retrieval-Augmented Generation (RAG)**
+   - Combines retrieved context with language model capabilities for enhanced responses
+   - Supports multiple API types (e.g., Ollama, LLaMA) for flexible deployment
+   - Implements a RAG pipeline for both document-based and web-based content
+
+10. **Adaptive Context Retrieval**
+    - Dynamically adjusts the amount of context retrieved based on query complexity
+    - Implements iterative searching and processing for web content
+    - Supports on-the-fly expansion of the knowledge base during conversations
+
+11. **Multi-stage Summarization**
+    - Provides capabilities for summarizing individual web pages
+    - Generates comprehensive final summaries from multiple sources
+    - Offers configurable summary sizes for different use cases
+
+12. **Entity Extraction and Linking**
+    - Extracts named entities from processed text
+    - Links entities across documents and web content
+    - Utilizes entity information to enhance the knowledge graph and improve search results
+
+13. **Modular Architecture**
+    - Designed with separate modules for different functionalities (e.g., document processing, web RAG, knol creation)
+    - Allows for easy extension and customization of system capabilities
+    - Supports integration of new search methods or processing techniques
+
+14. **Debug and Logging Capabilities**
+    - Implements comprehensive logging for system operations and errors
+    - Provides detailed debug information for search results and RAG processes
+    - Supports saving of intermediate results for analysis and improvement
+
+15. **User-friendly Interfaces**
+    - Offers a command-line interface for direct interaction with the RAG system
+    - Implements a graphical user interface for easy configuration and management
+    - Provides color-coded console output for improved readability and user experience
+
+These features make the ERAG system a powerful and flexible tool for document processing, information retrieval, and knowledge generation. The system's modular design and extensive customization options allow it to be adapted for a wide range of applications, from document-based question answering to web content analysis and comprehensive knowledge base creation.
+
 
 ## Components
 
