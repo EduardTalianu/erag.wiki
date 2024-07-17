@@ -1,4 +1,4 @@
-# ERAG (Embeddings and Retrieval-Augmented Generation) Wiki
+# ERAG Wiki
 
 ## Table of Contents
 1. [Overview](#overview)
