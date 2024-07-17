@@ -148,14 +148,7 @@ Refer to the Settings tab in the GUI for all customization options.
 - Optimize knowledge graph parameters for balance between detail and performance
 - Use query routing for efficient handling of different types of queries
 
-### Extending the System
 
-- Integrate new language models or APIs
-- Add custom search methods to `search_utils.py`
-- Develop new modules for specialized tasks (e.g., image analysis, audio processing)
-- Enhance the knowledge graph with domain-specific entity types and relationships
-
-For more detailed information on each component, refer to the respective module documentation. For any issues or feature requests, please open an issue on the GitHub repository.
 ## Module Details
 
 ### 1. Document Processing (`file_processing.py`)
